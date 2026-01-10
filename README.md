@@ -3,7 +3,7 @@
 ### Some Me
 
 * **AI** and **Data Science** major at the **National School of Artificial Intelligence (ENSIA)**.<br>
-* Reach out to me: **mohanned.kadache@gmail.com** or use these social links:
+* Reach out: **mohanned.kadache@gmail.com**
 
 ### Extra Links
 
