@@ -2,7 +2,7 @@
 
 ### Some Me
 
-* **AI** and **Data Science** major at the **National School of Artificial Intelligence (ENSIA)**.<br>
+* **Data Science** & **AI** Engineer from the **National School of Artificial Intelligence (ENSIA)**.<br>
 * Reach out: **mohanned.kadache@gmail.com**
 
 ### Extra Links
